@@ -110,6 +110,11 @@ for (i=0; i < page_ar.length-1; i++)
 	      displayname = "116th Congress";
 		  currenturl = "<a href=\"https://ustc-elh-static-website.s3.us-east-1.amazonaws.com/116th+congress/116th+congress.html" + "\">" + displayname + "</a>"; 
 		  break;
+		  	  case "117th+congress":
+	      displayname = "117th Congress";
+		  currenturl = "<a href=\"https://ustc-elh-static-website.s3.us-east-1.amazonaws.com/117th+congress/117th+congress.html" + "\">" + displayname + "</a>"; 
+		  break;
+
       default: 
 		  displayname = "Placeholder";
  } 

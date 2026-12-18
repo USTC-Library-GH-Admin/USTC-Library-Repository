@@ -1,0 +1,16 @@
+Temporary staging folder for the PL 117-6 legislative history documents.
+
+All documents were downloaded from official GovInfo sources. No HeinOnline,
+ProQuest, or AI-restricted websites were used.
+
+The PDF names and category folders mirror the S3 link names in:
+S3 ELH Website\117th congress\pl 117-6.html
+
+When uploading the documents to S3, preserve these names and matching folder
+structure. The March 11, March 16, March 24, and March 25 Congressional Record
+files are full daily Senate or House PDFs where GovInfo did not provide all
+cited pages as standalone PDFs. The page citations on the HTML page identify
+the relevant portions. Both March 24 citations share one daily Senate PDF.
+
+The source list names the public law file PUBL006.PS. This folder contains the
+official GovInfo PDF version, named publ006.pdf.
